@@ -1,6 +1,6 @@
 # Lista de paginas
 
-## [Inicio](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Inicio)
+## [Inicio](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Home)
 
 ### [Daily Review Meeting](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Daily-)
 
