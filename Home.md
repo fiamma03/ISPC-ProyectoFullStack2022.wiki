@@ -12,4 +12,4 @@ Ceremonias:
 
 [Sprint Planning Meeting](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Sprint-Planning-Meeting)
 
-
+[Daily Review Meeting](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Daily-Review-Meeting)
