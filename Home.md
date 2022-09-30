@@ -1,6 +1,6 @@
 # Proyecto Integrador - Grupo 52
 
-Bienvenido a la wiki del equipo de trabajo de ISPc N°52!
+Bienvenido a la wiki del equipo de trabajo de ISPC N°52!
 
 ## Proyecto - Agencia de Turismo
 
