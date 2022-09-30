@@ -10,5 +10,6 @@ El objetivo de éste proyecto es el desarrollar un Sitio Web para la promoción 
 
 Ceremonias:
 
+[Sprint Planning Meeting](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Sprint-Planning-Meeting)
 
 
