@@ -1,3 +1,2 @@
-### Sprint Planning Meeting - 17/09/2022
+#### [Sprint Planning 17/09/2022](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Sprint-Planning-17_09_2022)
 
-Resumen:
