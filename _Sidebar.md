@@ -2,7 +2,7 @@
 
 ## [Inicio](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Home)
 
-### [Daily Review Meeting](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Daily-)
+### [Daily Review Meeting](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Daily-Review-Meeting)
 
 ### [Sprint Planning Meeting](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Sprint-Planning-Meeting)
 
