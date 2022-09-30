@@ -1,6 +1,6 @@
 [Volver al inicio](/fiamma03/ISPC-ProyectoFullStack2022/wiki/Inicio)
 
-###Aclaracion 
+### Aclaracion 
 
 Debido a los horarios propios de cada miembro del grupo de trabajo, resulta imposible realizar Dailys todos los días, por lo que nos manejamos con un formato asincrónico vía Discord/Whatsapp y realizamos ceremonias cuando conseguimos que varios miembros tengan tiempo disponible
 
